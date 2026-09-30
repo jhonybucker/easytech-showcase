@@ -1,11 +1,11 @@
 # Easy Tech — portal interno de TI
 
-Aplicação web que centraliza a operação de TI de uma empresa de serviços com milhares de
+Aplicação web que centraliza a operação de TI da Ecolimp, empresa de serviços com milhares de
 colaboradores: contas Microsoft 365, termos de equipamento, inventário, licenças, contratos e
 as rotinas que antes eram feitas à mão, todos os dias.
 
 > Projeto que desenvolvo como Administrador de TI / M365. O código-fonte é privado (integra
-> sistemas internos da empresa); aqui estão o que o sistema faz, a arquitetura e as decisões
+> sistemas internos da Ecolimp); aqui estão o que o sistema faz, a arquitetura e as decisões
 > técnicas.
 
 ## O problema
@@ -99,5 +99,5 @@ flowchart LR
 
 ---
 
-*Código privado por integrar sistemas internos da empresa. Aberto a conversar sobre
+*Código privado por integrar sistemas internos da Ecolimp. Aberto a conversar sobre
 arquitetura, automação e o uso de IA no desenvolvimento — me chame!*
